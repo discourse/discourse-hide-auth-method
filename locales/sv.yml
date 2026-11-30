@@ -5,3 +5,7 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Dölj en eller flera autentiseringsmetoder i gränssnittet. De kan fortfarande nås via sina `/auth/{name}`-adresser.
+    settings:
+      hidden_auth_method_names: Autentiseringsmetoder som ska döljas. Du hittar namnen i respektive `/auth/{name}/callback`-adress
